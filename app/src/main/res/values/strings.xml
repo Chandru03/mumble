@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mumble</string>
+    <string name="tile_label">Dictate</string>
+    <string name="shortcut_dictate">Dictate</string>
+    <string name="process_text_label">Edit with Mumble</string>
+    <string name="recording_channel">Recording</string>
+    <string name="live_listening">Listening</string>
+    <string name="live_writing">Writing it down</string>
+    <string name="live_copied">Copied</string>
+    <string name="live_ready">Ready</string>
+    <string name="live_copy">Copy</string>
+    <string name="live_share">Share</string>
+    <string name="recording_stop">Stop</string>
+    <string name="accessibility_label">Mumble auto-paste</string>
+    <string name="accessibility_summary">Types finished dictation into the focused text field</string>
+    <string name="accessibility_description">When you dictate from the Quick Settings tile, Mumble uses this to put the finished text into the text field you were using. It looks at the screen only at that moment, never reads password fields, and sends nothing off your phone.</string>
+</resources>

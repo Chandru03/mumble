@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One UI finds the clock by its tag, needs it to be the outermost view, and sets its font and colour. -->
+<Chronometer xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/live_clock"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:singleLine="true"
+    android:tag="mumble_clock"
+    android:textColor="?android:attr/textColorPrimary" />

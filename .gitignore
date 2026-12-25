@@ -1,0 +1,18 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+# Models are never committed or bundled.
+*.litertlm
+*.onnx
+/models/
+# Fetched by Gradle, see app/build.gradle.kts.
+/app/libs/
+# Signing keys.
+*.jks
+*.keystore
+keystore.properties

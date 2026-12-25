@@ -1,0 +1,41 @@
+name: Bug report
+description: Something doesn't work the way it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please leave out anything private. Dictated text and recordings aren't needed unless the bug is about them.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it
+      placeholder: |
+        1. Open Mumble
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: Pixel 10, Android 16
+    validations:
+      required: true
+  - type: input
+    id: models
+    attributes:
+      label: Models installed
+      description: Settings, On-device model
+      placeholder: Gemma 4 E2B on GPU, Parakeet Ultra
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Optional. Check them for private text first.
+      render: text

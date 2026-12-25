@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mumble's mark: a salt crystal with a voice inside. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="28"
+    android:viewportHeight="28">
+    <path
+        android:pathData="M15.2,2.3L25.7,12.8a1.7,1.7 0 0,1 0,2.4L15.2,25.7a1.7,1.7 0 0,1 -2.4,0L2.3,15.2a1.7,1.7 0 0,1 0,-2.4L12.8,2.3a1.7,1.7 0 0,1 2.4,0z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M10,12.6V15.4 M14,9.4V18.6 M18,11.8V16.2"
+        android:strokeWidth="2.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+</vector>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mumble's mark, sized for the adaptive icon's safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="27.4"
+        android:translateY="27.4"
+        android:scaleX="1.9"
+        android:scaleY="1.9">
+        <path
+            android:pathData="M15.2,2.3L25.7,12.8a1.7,1.7 0 0,1 0,2.4L15.2,25.7a1.7,1.7 0 0,1 -2.4,0L2.3,15.2a1.7,1.7 0 0,1 0,-2.4L12.8,2.3a1.7,1.7 0 0,1 2.4,0z"
+            android:strokeWidth="2"
+            android:strokeColor="#F5F4F0"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M10,12.6V15.4 M18,11.8V16.2"
+            android:strokeWidth="2"
+            android:strokeColor="#F5F4F0"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M14,9.4V18.6"
+            android:strokeWidth="2"
+            android:strokeColor="#4A90D9"
+            android:strokeLineCap="round" />
+    </group>
+</vector>

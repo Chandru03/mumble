@@ -1,0 +1,26 @@
+LIBRARIES IN THE APP
+
+sherpa-onnx, Apache License 2.0. https://github.com/k2-fsa/sherpa-onnx
+ONNX Runtime, MIT License, linked into sherpa-onnx. https://github.com/microsoft/onnxruntime
+LiteRT-LM, Apache License 2.0. https://github.com/google-ai-edge/LiteRT-LM
+AndroidX, Jetpack Compose, Kotlin and kotlinx.coroutines, Apache License 2.0.
+
+FONTS AND ICONS IN THE APP
+
+Inter, JetBrains Mono and Space Grotesk, SIL Open Font License 1.1. See the *-OFL.txt files here.
+Lucide icons, ISC License. See Lucide-ISC.txt.
+
+MODELS, DOWNLOADED SEPARATELY AND NOT IN THE APP OR THIS REPOSITORY
+
+Gemma 4 E2B and E4B, by Google. Apache License 2.0. Converted to LiteRT-LM by the LiteRT community.
+https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm
+
+Parakeet Ultra, by Moondream. Creative Commons Attribution 4.0 (CC BY 4.0). Further trained from
+Parakeet TDT 0.6B v3 by NVIDIA (CC BY 4.0). Converted to 8-bit ONNX by the sherpa-onnx project.
+https://huggingface.co/moondream/parakeet-ultra
+https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+
+kmynas-parakeet-lt-v4, by Kristijonas Jakubsonas. CC BY 4.0. Fine-tuned from Parakeet TDT 0.6B v3 on
+LIEPA-3 (Vilnius University, CC BY 4.0). Converted to 8-bit ONNX by RobertasTa.
+https://huggingface.co/kristijonas/kmynas-parakeet-lt-v4
+https://huggingface.co/RobertasTa/kmynas-parakeet-lt-v4-onnx
